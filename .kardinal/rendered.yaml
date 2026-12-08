@@ -1,11 +1,11 @@
 # Written by kardinal-promoter for layout: branch. Do not edit: kardinal compares
 # the files below with their sha256 to find changes made outside a promotion.
-bundle: podinfo-sj898
-dryCommit: f732dbd56c105b196c5ba1ae3a72cdfa26978c4c
+bundle: podinfo-872x8
+dryCommit: f09ac80639978eb857ee824bb19c02dffcb02b4d
 dryPath: environments/prod
 environment: prod
 files:
-  e2e-testcore-renderedbranchkustomize-nodes-c091d437_deployment-podinfo-prod.yaml: 9d7bf1d5b299b5308a2528967ca3c196cdca8f5c089597074ae7d983feb6f99f
+  e2e-testcore-renderedbranchkustomize-nodes-c091d437_deployment-podinfo-prod.yaml: a11ef9e03b463fffd9167f6443075bbd638254c5ee7524b56c6ea684f5679455
   e2e-testcore-renderedbranchkustomize-nodes-c091d437_service-podinfo-prod.yaml: 8a4283944585e5d9c4d13201bed563e1fea9921d9650469ef98769fa5f6d043e
 namespace: e2e-testcore-renderedbranchkustomize-nodes-c091d437
 pipeline: podinfo
