@@ -1,6 +1,12 @@
 # Written by kardinal-promoter for layout: branch. Do not edit: kardinal compares
 # the files below with their sha256 to find changes made outside a promotion.
+bundle: podinfo-ct7gq
+dryCommit: 453280804293f85adad74f408cd6d4fd4fcc1a7c
+dryPath: environments/prod
 environment: prod
-files: {}
+files:
+  e2e-testcore-renderedbranchkustomize-compact-a2f0596c_deployment-podinfo-prod.yaml: f8370fee8b3526abe13c5f6e9fe05ff7d3702c7bbc78a9207fbcff0141ab9491
+  e2e-testcore-renderedbranchkustomize-compact-a2f0596c_service-podinfo-prod.yaml: 1e3bbdaea6d3e216019de9d812cc3302cde5f407997b3cd837df1aac04deaefd
 namespace: e2e-testcore-renderedbranchkustomize-compact-a2f0596c
 pipeline: podinfo
+renderer: kustomize
